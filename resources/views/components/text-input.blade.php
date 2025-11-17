@@ -1,0 +1,1 @@
+<input {{ $attributes->merge(['class' => 'input-glass w-full px-4 py-3 rounded-xl text-logo-forest placeholder-logo-forest/50 focus:outline-none focus:ring-2 focus:ring-logo-green/50 transition-all duration-300']) }}>
